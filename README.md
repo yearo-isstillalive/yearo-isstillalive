@@ -1,6 +1,6 @@
 <!-- FORMATTING SYNTAX DOCUMENTATION: https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax -->
 
-# Hello hi 💥
+# hello hi 💥
 
 > [!WARNING]
 > **THIS SECTION A WORK IN PROGRESS!!**
